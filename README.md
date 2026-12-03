@@ -118,3 +118,4 @@ Adicione antes do `</head>`:
 - **Paleta:** Navy (#0F1F38) + Gold (#B8962E) + Cream (#F8F5EE)
 - **Grid:** 12 colunas, container 1200px
 - **Breakpoints:** 480px / 768px / 1024px
+- att.03/12/2026
