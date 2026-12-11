@@ -1611,67 +1611,6 @@ h1, h2, h3, h4 {
   font-size: 0.92rem;
   line-height: 1.7;
 }
-.fraud-modal {
-  position: fixed;
-  inset: 0;
-  display: none;
-  z-index: 1200;
-}
-.fraud-modal.is-open { display: block; }
-.fraud-modal__backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(8, 16, 30, 0.72);
-  backdrop-filter: blur(3px);
-}
-.fraud-modal__dialog {
-  position: relative;
-  width: min(92vw, 760px);
-  max-height: 88vh;
-  overflow: auto;
-  margin: 5vh auto;
-  background: var(--white);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-card);
-  padding: var(--space-xl);
-}
-.fraud-modal__close {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
-  background: none;
-  border: none;
-  font-size: 1.75rem;
-  color: var(--navy);
-  cursor: pointer;
-}
-.fraud-modal__logo {
-  height: 160px;
-  width: auto;
-  display: block;
-  margin: 0 auto var(--space-md);
-}
-.fraud-modal__label {
-  text-align: center;
-  display: block;
-}
-.fraud-modal__title {
-  text-align: center;
-  color: var(--navy);
-  margin: 0.75rem 0 1rem;
-  font-family: var(--font-serif);
-  font-size: clamp(1.8rem, 3vw, 2.4rem);
-}
-.fraud-modal__content p {
-  color: var(--text-body);
-  margin-bottom: 0.95rem;
-}
-.fraud-modal__actions {
-  display: flex;
-  justify-content: center;
-  margin-top: var(--space-lg);
-}
-
 /* ── RESPONSIVE ────────────────────────────────────────────── */
 @media (max-width: 1024px) {
   .differentials__grid { grid-template-columns: repeat(2, 1fr); }
@@ -1728,7 +1667,6 @@ h1, h2, h3, h4 {
   .about-home__img-wrap { height: 380px; }
   .contact-map-embed,
   .contact-map-embed iframe { min-height: 320px; height: 320px; }
-  .fraud-modal__dialog { padding: var(--space-lg); margin: 4vh auto; }
 }
 
 @media (max-width: 480px) {
@@ -1756,7 +1694,6 @@ h1, h2, h3, h4 {
 .hero__subtitle,
 .contact-whatsapp-block p,
 .footer__brand-text,
-.fraud-modal__content p,
 .office-content__profile-card ul li,
 .office-team__list li,
 .office-content__credentials li,
@@ -1803,9 +1740,7 @@ h1, h2, h3, h4, h5, h6,
 .areas__header .heading-1,
 .differentials__header .heading-1,
 .topic-tag,
-.office-team__name,
-.fraud-modal__title,
-.fraud-modal__label {
+.office-team__name {
   text-align: inherit;
 }
 
