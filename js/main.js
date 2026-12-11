@@ -152,6 +152,21 @@
 
 
 (function () {
+  const modal = document.getElementById('fraudModal');
+  if (modal && !sessionStorage.getItem('fraudModalSeen')) {
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeFraudModal() {
+    if (!modal) return;
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    sessionStorage.setItem('fraudModalSeen', 'true');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-close-fraud]').forEach(btn => btn.addEventListener('click', closeFraudModal));
+
   document.querySelectorAll('.about-home__carousel').forEach(carousel => {
     const slides = carousel.querySelectorAll('.about-home__img-photo');
     const prev = carousel.querySelector('.about-home__carousel-btn--prev');
