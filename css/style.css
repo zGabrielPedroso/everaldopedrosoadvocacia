@@ -1931,3 +1931,6 @@ h1, h2, h3, h4, h5, h6,
   height: auto;
   min-height: 0;
 }
+
+/* Garantia: aviso antigo nunca aparece, mesmo com HTML antigo em cache */
+.fraud-modal { display: none !important; }
